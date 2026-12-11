@@ -1,0 +1,17 @@
+DEVTOOLS2 WEBSITE — GITHUB PAGES
+
+1. Extract this ZIP.
+2. Open https://github.com/masonhain14-a11y/KettuCord-DevTools2
+3. Upload index.html, the assets folder, and .nojekyll to the ROOT of the branch published by GitHub Pages. Do not upload the ZIP itself.
+4. Keep your existing README.md, kettu.js, and all required source/license files. The website does not replace the JavaScript bundle.
+5. Under Settings > Pages, select Deploy from a branch and the appropriate branch / (root), if not already configured.
+6. After deployment completes, visit:
+   https://masonhain14-a11y.github.io/KettuCord-DevTools2/
+
+The page is standalone HTML/CSS/JS. No Bun, npm, server, or external fonts are required. GitHub Pages will serve index.html instead of the README as the homepage.
+
+The install and download links assume that your actual compiled kettu.js is published at the repository root. This ZIP does not include it.
+
+To preview locally, open index.html in a browser. Clipboard support may require HTTPS or localhost; the site falls back to selecting the URL.
+
+To update the website, edit index.html and assets/site.css (styles) or assets/site.js (interactions). The displayed version is 2.2.2, matching the project README.
