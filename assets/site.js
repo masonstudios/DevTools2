@@ -12,6 +12,10 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape' && menu.getAt
 const copy = document.getElementById('copy-url');
 const url = document.getElementById('bundle-url');
 const status = document.getElementById('copy-status');
+// Resolve the actual deployed path, including capitalization, rather than guessing.
+if (location.hostname.toLowerCase() === 'masonstudios.github.io') {
+  url.textContent = new URL('kettu-v3.0.0.js', document.baseURI).href;
+}
 copy.addEventListener('click', async () => {
   try {
     if (!navigator.clipboard) throw new Error('Clipboard unavailable');
@@ -25,3 +29,10 @@ copy.addEventListener('click', async () => {
     status.textContent = 'URL selected. Use your device’s Copy command.';
   }
 });
+
+document.querySelectorAll('[data-copy]').forEach(button => button.addEventListener('click', async () => {
+  const target = document.getElementById(button.dataset.copy);
+  if (!target) return;
+  try { await navigator.clipboard.writeText(target.textContent.trim()); button.textContent = 'Copied'; }
+  catch (_) { const range = document.createRange(); range.selectNodeContents(target); const sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(range); button.textContent = 'Selected'; }
+}));

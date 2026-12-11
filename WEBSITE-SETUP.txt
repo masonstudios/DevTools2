@@ -1,17 +1,10 @@
-DEVTOOLS2 WEBSITE — GITHUB PAGES
+DevTools2 v3.0.0 — GitHub Pages website
 
-1. Extract this ZIP.
-2. Open https://github.com/masonhain14-a11y/KettuCord-DevTools2
-3. Upload index.html, the assets folder, and .nojekyll to the ROOT of the branch published by GitHub Pages. Do not upload the ZIP itself.
-4. Keep your existing README.md, kettu.js, and all required source/license files. The website does not replace the JavaScript bundle.
-5. Under Settings > Pages, select Deploy from a branch and the appropriate branch / (root), if not already configured.
-6. After deployment completes, visit:
-   https://masonhain14-a11y.github.io/KettuCord-DevTools2/
-
-The page is standalone HTML/CSS/JS. No Bun, npm, server, or external fonts are required. GitHub Pages will serve index.html instead of the README as the homepage.
-
-The install and download links assume that your actual compiled kettu.js is published at the repository root. This ZIP does not include it.
-
-To preview locally, open index.html in a browser. Clipboard support may require HTTPS or localhost; the site falls back to selecting the URL.
-
-To update the website, edit index.html and assets/site.css (styles) or assets/site.js (interactions). The displayed version is 2.2.2, matching the project README.
+Extract the ZIP and upload its CONTENTS to the root of masonstudios/DevTools2.
+Keep your existing LICENSE and .github/workflows configuration.
+The package contains the full website, README and existing v3 build script, not compiled bundles.
+Upload kettu.js and kettu-v3.0.0.js separately using the build script if needed.
+Keep both bundles in the publishing branch. Use the versioned URL for installation.
+In Settings > Pages, deploy main / (root) or use your existing deployment workflow.
+Open the exact Pages URL shown by GitHub; the site copy button resolves the deployed path.
+Verify both files serve JavaScript and check the DevTools2 version on iOS.
